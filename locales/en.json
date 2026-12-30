@@ -1,0 +1,22 @@
+{
+    "title": "Used Car Price Prediction",
+    "header": "A machine learning project that predicts the price of used cars using Scikit-learn.",
+    "description": "This app uses machine learning to predict the price of a used car. It loads a pre-trained linear regression model, which takes as input various features of the car, such as the manufacturing year, the number of kilometers driven, the transmission type, and the engine size. The app preprocesses the input data by encoding categorical features.",
+    "properties": "Enter properties of the car:",
+    "car_brand": "Car Brand",
+    "year": "Year",
+    "km_driven": "Km driven",
+    "engine_capacity": "Engine Capacity (CC)",
+    "transmission": "Transmission",
+    "manual": "Manual",
+    "automatic": "Automatic",
+    "ownership": "Ownership",
+    "1st owner": "1st owner",
+    "2nd owner": "2nd owner",
+    "3rd owner": "3rd owner",
+    "predict": "Predict",
+    "prediction_result": "Prediction result:",
+    "price": "Price:",
+    "approximately": "Approximately:",
+    "selected_car": "Selected car"
+}
