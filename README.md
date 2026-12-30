@@ -1,4 +1,4 @@
-# Used Car Price Predictor
+# Used Car Price Predictor App
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B.svg)
