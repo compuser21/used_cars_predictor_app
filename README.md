@@ -206,18 +206,6 @@ Then open the local URL shown in the terminal (usually `http://localhost:8501`).
 
 ---
 
-## Future Improvements
-
-- Use live exchange rates from an API.
-
-- Add more input features (fuel type, insurance, service history).
-
-- Upgrade to a stronger model (tuned Gradient Boosting, XGBoost / LightGBM).
-
-- Show a price range instead of a single number.
-
----
-
 ## Related Project
 
 - [used_cars_ml](https://github.com/compuser21/used_cars_ml): model training, comparison, tuning, and evaluation.
