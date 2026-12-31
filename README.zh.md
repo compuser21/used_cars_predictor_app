@@ -70,7 +70,7 @@
 用户输入（Streamlit 表单）
         ↓
 特征预处理（prediction.py）
-  - 类别特征编码（品牌、变速箱、车主次数）
+  - 类别特征编码（品牌、变速箱、所有权）
   - 特征缩放
         ↓
 预训练模型（models/）
@@ -170,7 +170,7 @@ streamlit run main.py
 2. 选择**汽车品牌**。
 3. 用滑块设置**生产年份**。
 4. 输入**行驶里程**和**发动机排量**。
-5. 选择**变速箱**类型和**车主次数**。
+5. 选择**变速箱**类型和**所有权**。
 6. 点击**预测**按钮。
 7. 在**预测结果**栏查看估算价格。
 
@@ -197,15 +197,6 @@ streamlit run main.py
 
 ---
 
-## 未来改进
-
-- 通过 API 获取实时汇率。
-- 增加更多输入特征（燃料类型、保险、保养记录）。
-- 升级为性能更强的模型（调优后的 Gradient Boosting、XGBoost / LightGBM）。
-- 显示价格区间，而非单一数值。
-
----
-
 ## 相关项目
 
 - [used_cars_ml](https://github.com/compuser21/used_cars_ml)：模型训练、对比、调优与评估。
@@ -214,7 +205,7 @@ streamlit run main.py
 
 ## 作者
 
-- Li Zhao（compuser21）
+- 李炤（compuser21）
 - 志向：数据分析师 / 机器学习工程师
 - 专注领域：数据分析、机器学习及实际数据项目
 - [GitHub：@compuser21](https://github.com/compuser21)
