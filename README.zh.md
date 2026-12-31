@@ -60,7 +60,7 @@
 | 行驶里程（公里） | 数字输入框 | 0 – 500,000 |
 | 发动机排量（CC） | 数字输入框 | 500 – 3000 |
 | 变速箱 | 下拉菜单 | 手动 / 自动 |
-| 车主次数 | 下拉菜单 | 第一任 / 第二任 / 第三任车主 |
+| 所有权 | 下拉菜单 | 一手车 / 二手车 / 三手车 |
 
 ---
 
@@ -82,7 +82,7 @@
 在应用中显示结果
 ```
 
-模型使用 Kaggle 数据集 [Cars India Pre-Owned](https://www.kaggle.com/datasets/mrmars1010/cars-india-pre-owned) 训练，因此原始预测值以**印度卢比（INR）**为单位。
+模型使用 Kaggle 数据集 [Cars India Pre-Owned](https://www.kaggle.com/datasets/mrmars1010/cars-india-pre-owned) 训练，因此原始预测值以 **印度卢比（INR）** 为单位。
 
 ---
 
