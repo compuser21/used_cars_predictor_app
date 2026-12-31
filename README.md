@@ -1,5 +1,7 @@
 # Used Car Price Predictor App
 
+**English** | [简体中文](README.zh.md)
+
 ![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B.svg)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Library-blue.svg)
